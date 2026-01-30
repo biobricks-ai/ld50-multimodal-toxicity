@@ -1,0 +1,11 @@
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    outs:
+      - download/combined_dataset.csv
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+      - download/combined_dataset.csv
+    outs:
+      - brick/data.parquet

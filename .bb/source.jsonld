@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "Multimodal Dataset for LD50 Toxicity Prediction",
+  "url": "https://zenodo.org/records/15800696/files/combined_dataset.csv?download=1",
+  "dateAccessed": "2025-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Unknown Authors (2025). Multimodal Dataset for LD50 Toxicity Prediction. Zenodo."
+}

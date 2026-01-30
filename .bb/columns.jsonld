@@ -1,0 +1,64 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "code",
+      "description": "Compound identifier code (e.g. PubChem CID)",
+      "dataType": "string"
+    },
+    {
+      "name": "common_name",
+      "description": "Common name of the compound",
+      "dataType": "string"
+    },
+    {
+      "name": "trade_name",
+      "description": "Trade name(s) of the compound",
+      "dataType": "string"
+    },
+    {
+      "name": "molecular_formula",
+      "description": "Molecular formula",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "affinity_7e3d",
+      "description": "Binding affinity to 7E3D",
+      "dataType": "float"
+    },
+    {
+      "name": "affinity_8dt2",
+      "description": "Binding affinity to 8DT2",
+      "dataType": "float"
+    },
+    {
+      "name": "image_path",
+      "description": "Relative path to image file in original dataset",
+      "dataType": "string"
+    },
+    {
+      "name": "ld50_oral",
+      "@type": "obo:OBI_0001927",
+      "description": "Acute Oral LD50",
+      "unitCode": "mg/kg",
+      "measurementTechnique": "experimental"
+    },
+    {
+      "name": "ld50_dermal",
+      "@type": "obo:OBI_0001927",
+      "description": "Acute Dermal LD50",
+      "unitCode": "mg/kg",
+      "measurementTechnique": "experimental"
+    }
+  ]
+}

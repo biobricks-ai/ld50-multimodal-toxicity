@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "ld50-multimodal-toxicity",
+  "description": "A multimodal dataset for LD50 toxicity prediction containing 7,413 compounds with SMILES, experimental LD50 values, and calculated descriptors. It combines data from multiple sources for robust toxicity modeling.",
+  "keywords": ["toxicology", "chemistry", "LD50", "QSAR", "machine learning"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2025-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "experimental LD50 determination",
+  "variableMeasured": ["LD50", "chemical structure"]
+}

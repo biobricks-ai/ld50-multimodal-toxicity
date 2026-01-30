@@ -1,0 +1,21 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    outs:
+    - path: download/combined_dataset.csv
+      hash: md5
+      md5: f01908c3043c4dc4488e271cbbf05a29
+      size: 39633
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/combined_dataset.csv
+      hash: md5
+      md5: f01908c3043c4dc4488e271cbbf05a29
+      size: 39633
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 7fd80d51d806f3e6c1855555e51e0247
+      size: 26179
